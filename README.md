@@ -2,6 +2,8 @@
 
 [Ironmon Tracker](https://github.com/besteon/Ironmon-Tracker) extension. Replaces the `Moves x/y (z)` header with a list of the next few upcoming move levels.
 
+![Compact Move Levels in action](screenshots/1.png)
+
 Shows up to 5 levels. Colors:
 
 - Yellow on the first one when you're one level away from learning it (same yellow the Tracker already uses).
